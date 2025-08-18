@@ -13,8 +13,8 @@ github.com/fsnotify/fsnotify v1.4.9 h1:hsms1Qyu0jgnwNXIxa+/V/PDsU6CfLf6CNO8H7IWo
 github.com/fsnotify/fsnotify v1.4.9/go.mod h1:znqG4EE+3YCdAaPaxE2ZRY/06pZUdp0tY4IgpuI1SZQ=
 github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek=
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
-github.com/ohsu-comp-bio/fhir/go/protopath v0.7.4 h1:UnSxLhWaj0S2LwDmwEaoEkgtHIrRSwE2LiezXPbVuxI=
-github.com/ohsu-comp-bio/fhir/go/protopath v0.7.4/go.mod h1:HbcIpajWRTTeeSSi7maEzVBX9Wiq+CpUm1P3/dUXIUg=
+github.com/google/fhir/go/protopath v0.7.4 h1:UnSxLhWaj0S2LwDmwEaoEkgtHIrRSwE2LiezXPbVuxI=
+github.com/google/fhir/go/protopath v0.7.4/go.mod h1:HbcIpajWRTTeeSSi7maEzVBX9Wiq+CpUm1P3/dUXIUg=
 github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=
 github.com/google/go-cmp v0.6.0/go.mod h1:17dUlkBOakJ0+DkrSSNjCkIjxS6bF9zb3elmeNGIjoY=
 github.com/google/gofuzz v1.0.0/go.mod h1:dBl0BpW6vV/+mYPU4Po3pmUjxk6FQPldtuIdl/M65Eg=
@@ -28,6 +28,10 @@ github.com/modern-go/reflect2 v1.0.1 h1:9f412s+6RmYXLWZSEzVVgPGK7C2PphHj5RJrvfx9
 github.com/modern-go/reflect2 v1.0.1/go.mod h1:bx2lNnkwVCuqBIxFjflWJWanXIb3RllmbCylyMrvgv0=
 github.com/nxadm/tail v1.4.8 h1:nPr65rt6Y5JFSKQO7qToXr7pePgD6Gwiw05lkbyAQTE=
 github.com/nxadm/tail v1.4.8/go.mod h1:+ncqLTQzXmGhMZNUePPaPqPvBxHAIsmXswZKocGu+AU=
+github.com/ohsu-comp-bio/fhir/go/protopath v0.0.0-20250818205055-42deba747587 h1:XC10rNcFflDWolqF+g+McSYD9S8pvGzmRdl5wdexiH8=
+github.com/ohsu-comp-bio/fhir/go/protopath v0.0.0-20250818205055-42deba747587/go.mod h1:/uWIApLrdaoikecr1PmFOWN1vcCK0s9NXAMsZlZYH+A=
+github.com/ohsu-comp-bio/fhir/go/protopath v0.7.4 h1:UnSxLhWaj0S2LwDmwEaoEkgtHIrRSwE2LiezXPbVuxI=
+github.com/ohsu-comp-bio/fhir/go/protopath v0.7.4/go.mod h1:HbcIpajWRTTeeSSi7maEzVBX9Wiq+CpUm1P3/dUXIUg=
 github.com/onsi/ginkgo v1.16.5 h1:8xi0RTUf59SOSfEtZMvwTvXYMzG4gV23XVHOZiXNtnE=
 github.com/onsi/gomega v1.33.0 h1:snPCflnZrpMsy94p4lXVEkHo12lmPnc3vY5XBbreexE=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=

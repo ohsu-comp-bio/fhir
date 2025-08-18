@@ -7,7 +7,6 @@ require (
 	github.com/antlr4-go/antlr/v4 v4.13.0
 	github.com/bazelbuild/rules_go v0.24.5
 	github.com/golang/protobuf v1.5.4
-	github.com/ohsu-comp-bio/fhir/go/protopath v0.7.4
 	github.com/google/go-cmp v0.6.0
 	github.com/json-iterator/go v1.1.10
 	golang.org/x/exp v0.0.0-20230515195305-f3d0a9c9a5cc
@@ -18,6 +17,7 @@ require (
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
 	github.com/modern-go/reflect2 v1.0.1 // indirect
 	github.com/nxadm/tail v1.4.8 // indirect
+	github.com/ohsu-comp-bio/fhir/go/protopath v0.0.0-20250818205055-42deba747587 // indirect
 	github.com/serenize/snaker v0.0.0-20201027110005-a7ad2135616e // indirect
 	github.com/stretchr/testify v1.5.1 // indirect
 	golang.org/x/net v0.23.0 // indirect
