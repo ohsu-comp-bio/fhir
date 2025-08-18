@@ -20,15 +20,15 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/google/fhir/go/fhirversion"
-	"github.com/google/fhir/go/jsonformat/internal/accessor"
-	"github.com/google/fhir/go/jsonformat/internal/jsonpbhelper"
+	"github.com/ohsu-comp-bio/fhir/go/fhirversion"
+	"github.com/ohsu-comp-bio/fhir/go/jsonformat/internal/accessor"
+	"github.com/ohsu-comp-bio/fhir/go/jsonformat/internal/jsonpbhelper"
 	"golang.org/x/exp/maps"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/reflect/protoreflect"
 
 	anypb "google.golang.org/protobuf/types/known/anypb"
-	apb "github.com/google/fhir/go/proto/google/fhir/proto/annotations_go_proto"
+	apb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/annotations_go_proto"
 )
 
 // jsonFormat is the format in which the marshaller will represent the FHIR

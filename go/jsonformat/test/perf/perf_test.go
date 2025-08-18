@@ -26,11 +26,11 @@ import (
 	"testing"
 
 	"github.com/bazelbuild/rules_go/go/tools/bazel"
-	"github.com/google/fhir/go/fhirversion"
-	"github.com/google/fhir/go/jsonformat"
-	d4pb "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/datatypes_go_proto"
-	r4binarypb "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/resources/binary_go_proto"
-	r4pb "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/resources/bundle_and_contained_resource_go_proto"
+	"github.com/ohsu-comp-bio/fhir/go/fhirversion"
+	"github.com/ohsu-comp-bio/fhir/go/jsonformat"
+	d4pb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/datatypes_go_proto"
+	r4binarypb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/resources/binary_go_proto"
+	r4pb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/resources/bundle_and_contained_resource_go_proto"
 )
 
 const (

@@ -17,7 +17,7 @@ package jsonformat
 import (
 	"fmt"
 
-	"github.com/google/fhir/go/fhirversion"
+	"github.com/ohsu-comp-bio/fhir/go/fhirversion"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/reflect/protoreflect"
 	"bitbucket.org/creachadair/stringset"

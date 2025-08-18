@@ -21,8 +21,8 @@
 package basic_go_proto
 
 import (
-	_ "github.com/google/fhir/go/proto/google/fhir/proto/annotations_go_proto"
-	datatypes_go_proto "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/datatypes_go_proto"
+	_ "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/annotations_go_proto"
+	datatypes_go_proto "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/datatypes_go_proto"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	anypb "google.golang.org/protobuf/types/known/anypb"

@@ -21,7 +21,7 @@
 package datatypes_go_proto
 
 import (
-	_ "github.com/google/fhir/go/proto/google/fhir/proto/annotations_go_proto"
+	_ "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/annotations_go_proto"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

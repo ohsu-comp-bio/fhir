@@ -30,21 +30,21 @@ import (
 	"runtime"
 
 	"github.com/bazelbuild/rules_go/go/tools/bazel"
-	"github.com/google/fhir/go/fhirversion"
-	"github.com/google/fhir/go/jsonformat/internal/jsonpbhelper"
-	"github.com/google/fhir/go/jsonformat"
-	"github.com/google/fhir/go/protopath"
+	"github.com/ohsu-comp-bio/fhir/go/fhirversion"
+	"github.com/ohsu-comp-bio/fhir/go/jsonformat/internal/jsonpbhelper"
+	"github.com/ohsu-comp-bio/fhir/go/jsonformat"
+	"github.com/ohsu-comp-bio/fhir/go/protopath"
 	"github.com/google/go-cmp/cmp"
 	"google.golang.org/protobuf/encoding/prototext"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/testing/protocmp"
 	"bitbucket.org/creachadair/stringset"
 
-	r4pb "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/resources/bundle_and_contained_resource_go_proto"
-	r4compositionpb "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/resources/composition_go_proto"
-	r4observationpb "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/resources/observation_go_proto"
-	r4patientpb "github.com/google/fhir/go/proto/google/fhir/proto/r4/core/resources/patient_go_proto"
-	r3pb "github.com/google/fhir/go/proto/google/fhir/proto/stu3/resources_go_proto"
+	r4pb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/resources/bundle_and_contained_resource_go_proto"
+	r4compositionpb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/resources/composition_go_proto"
+	r4observationpb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/resources/observation_go_proto"
+	r4patientpb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/r4/core/resources/patient_go_proto"
+	r3pb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/stu3/resources_go_proto"
 )
 
 const (

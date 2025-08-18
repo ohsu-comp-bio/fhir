@@ -1,4 +1,4 @@
-module github.com/google/fhir/go/protopath
+module github.com/ohsu-comp-bio/fhir/go/protopath
 
 go 1.19
 

@@ -17,13 +17,13 @@ package jsonformat
 import (
 	"fmt"
 
-	"github.com/google/fhir/go/fhirversion"
+	"github.com/ohsu-comp-bio/fhir/go/fhirversion"
 	"google.golang.org/protobuf/proto"
 	"bitbucket.org/creachadair/stringset"
 
-	dpb "github.com/google/fhir/go/proto/google/fhir/proto/stu3/datatypes_go_proto"
-	epb "github.com/google/fhir/go/proto/google/fhir/proto/stu3/fhirproto_extensions_go_proto"
-	rpb "github.com/google/fhir/go/proto/google/fhir/proto/stu3/resources_go_proto"
+	dpb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/stu3/datatypes_go_proto"
+	epb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/stu3/fhirproto_extensions_go_proto"
+	rpb "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/stu3/resources_go_proto"
 )
 
 type r3Config struct{}

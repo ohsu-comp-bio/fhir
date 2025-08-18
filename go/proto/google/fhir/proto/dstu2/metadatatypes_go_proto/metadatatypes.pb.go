@@ -21,9 +21,9 @@
 package metadatatypes_go_proto
 
 import (
-	_ "github.com/google/fhir/go/proto/google/fhir/proto/annotations_go_proto"
-	codes_go_proto "github.com/google/fhir/go/proto/google/fhir/proto/dstu2/codes_go_proto"
-	datatypes_go_proto "github.com/google/fhir/go/proto/google/fhir/proto/dstu2/datatypes_go_proto"
+	_ "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/annotations_go_proto"
+	codes_go_proto "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/dstu2/codes_go_proto"
+	datatypes_go_proto "github.com/ohsu-comp-bio/fhir/go/proto/google/fhir/proto/dstu2/datatypes_go_proto"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
